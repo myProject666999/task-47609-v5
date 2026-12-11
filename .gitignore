@@ -4,3 +4,13 @@
 *.key
 secrets/
 *.token
+
+# 构建产物
+*.o
+test_correctness
+bench_runner
+.perf/
+.tmp/
+.tmp_dict.txt
+core
+core.*
